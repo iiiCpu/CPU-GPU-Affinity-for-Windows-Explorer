@@ -1,0 +1,27 @@
+// Russian (65001) resources for the "Привязка устройств" property page.
+#pragma code_page(65001)
+#include <winresrc.h>
+#include "resource.h"
+
+LANGUAGE LANG_RUSSIAN, SUBLANG_RUSSIAN_RUSSIA
+
+// The page is sized like the standard Explorer file properties page (356x447 px at 96 DPI,
+// i.e. 203x238 DLU) so that adding this tab does not enlarge the property sheet window.
+IDD_DEVICE_AFFINITY_PAGE DIALOGEX 0, 0, 203, 238
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED
+FONT 9, "Segoe UI", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Привязка к процессорам (CPU)", IDC_CPU_GROUP, 6, 5, 191, 112
+    CONTROL         "", IDC_CPU_VIEW, "Static", SS_LEFT | WS_CHILD, 12, 17, 179, 92
+
+    GROUPBOX        "Лимит потоков процесса", IDC_THREADS_GROUP, 6, 120, 191, 32
+    LTEXT           "Потоков (1–4096):", IDC_THREADS_LABEL, 12, 135, 60, 10
+    EDITTEXT        IDC_THREADS_EDIT, 75, 132, 36, 14, ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "пусто/0 — без лимита", IDC_THREADS_HINT, 114, 135, 77, 10
+
+    GROUPBOX        "Предпочтительный графический процессор (GPU)", IDC_GPU_GROUP, 6, 155, 191, 33
+    LTEXT           "GPU:", IDC_GPU_LABEL, 12, 170, 22, 10
+    COMBOBOX        IDC_GPU_COMBO, 37, 167, 154, 75, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+
+    LTEXT           "", IDC_FOOTER, 6, 191, 191, 43
+END

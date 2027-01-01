@@ -1,0 +1,11 @@
+# Generated build and package output
+/build/
+/artifacts/
+/dist/
+/out/
+
+# Visual Studio and CMake user state
+.vs/
+CMakeSettings.json
+*.user
+*.suo
