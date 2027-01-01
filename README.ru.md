@@ -16,7 +16,7 @@ DeviceAffinity — расширение оболочки Windows для теку
 
 ## Скриншоты
 
-![Страница свойств DeviceAffinity](docs/screenshots/device-affinity-page-en.png)
+![Страница свойств DeviceAffinity](docs/screenshots/device-affinity-page.png)
 
 ## Возможности и доступность
 
